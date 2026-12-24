@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nari’s house</title>
+<meta name="claude:search" content="A character website for Narina June “Nari” Solis, shown as a house with three rooms. Visitors turn each room and click objects to read about her, her backstory and her cat café.">
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Nari’s house</h1>
+<nav aria-label="Rooms"><button class="arrow" id="prev" aria-label="Previous room">‹</button> <button class="arrow" id="next" aria-label="Next room">›</button></nav>
+<div id="view"></div>
+
+<p id="hint"></p><div id="card" aria-live="polite" hidden></div>
+<p id="credit">Room pictures made with <a href="https://hijessie.space">hijessie.space</a>. Café model: “<a href="https://sketchfab.com/3d-models/cafe-house-cff33d40499f4445a9c55f3a381b2263">Cafe House</a>” by <a href="https://sketchfab.com/reightar">reightar</a>, <a href="http://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, compressed for the web.</p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
